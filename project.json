@@ -1,0 +1,17 @@
+{
+  "number": 232,
+  "name": "aws-static-planner",
+  "title": "AWS Static Planner",
+  "niche": "deployable static service status page",
+  "target_user": "SaaS operators",
+  "primary_skill": "AWS configuration",
+  "secondary_skills": "Planner, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "create a constrained plan from user goals and available resources for deployable static service status page.",
+  "input_data": "goals and constraints",
+  "expected_output": "ordered plan with rationale",
+  "uniqueness": "Domain aws-static addresses deployable static service status page; workflow planner uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 24,
+  "workflow_index": 2
+}
